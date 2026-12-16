@@ -44,7 +44,7 @@ return function(dt, lf, id, ac, ec)
         if p =="\\" and flag then
             flag = nil
         else
-            flat = true
+            flag = true
         end
         p, i = c, i + 1
     end
